@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mis gastos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="theme-color" content="#2f7d5b">
+<meta name="apple-mobile-web-app-title" content="Gastos">
+<style>
+:root{--bg:#f4f5f2;--card:#fff;--text:#1d2320;--muted:#7b837e;--accent:#2f7d5b;--line:#e8eae6;--danger:#c0392b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#121413;--card:#1e2220;--text:#f0f2ee;--muted:#98a09b;--accent:#4fb88a;--line:#2e3330;--danger:#e57366}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:520px;margin:0 auto;padding:14px 16px 120px}
+.top{background:linear-gradient(135deg,#2f7d5b,#3f9a74);color:#fff;border-radius:22px;padding:16px 18px 20px;box-shadow:0 6px 18px rgba(47,125,91,.3)}
+.top select{width:auto;max-width:100%;background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:12px;padding:8px 12px;font:600 15px inherit;text-transform:capitalize}
+.top select option{color:#000}
+.top small{display:block;opacity:.85;margin-top:14px}
+.top b{font-size:40px;letter-spacing:-1px}
+.card{background:var(--card);border-radius:20px;padding:16px;margin-top:14px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+#grafico{display:none;flex-direction:column;align-items:center;gap:10px}
+.leyenda{width:100%}
+.lg{display:flex;align-items:center;gap:10px;padding:9px 8px;border-radius:12px;font-size:15px}
+.lg i{width:12px;height:12px;border-radius:50%;flex:none}
+.lg span{flex:1}
+.lg em{color:var(--muted);font-style:normal;width:40px;text-align:right}
+.lg.on{background:var(--line)}
+.lg.dim{opacity:.4}
+.buscar{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:14px;padding:0 14px;margin-top:14px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.buscar input{border:0;background:none;outline:0;color:var(--text);font-size:16px;padding:13px 0;width:100%}
+.aviso{color:var(--muted);font-size:14px;margin:10px 4px 0;display:none}
+.aviso button{border:0;background:var(--line);color:var(--text);border-radius:20px;padding:4px 10px;font-size:13px;margin-left:6px}
+ul{list-style:none;padding:0;margin:12px 0 0}
+li{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:16px;padding:12px;margin-bottom:8px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.ic{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+.info{flex:1;min-width:0}
+.name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500}
+.meta{color:var(--muted);font-size:13px;margin-top:2px}
+.amt{font-weight:700}
+.empty{color:var(--muted);text-align:center;margin:28px 16px;line-height:1.5}
+#fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:62px;height:62px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:34px;line-height:1;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.velo{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);align-items:flex-end;justify-content:center;z-index:20}
+.velo.on{display:flex}
+.hoja{background:var(--card);width:100%;max-width:520px;max-height:94%;overflow:auto;border-radius:24px 24px 0 0;padding:20px 18px calc(18px + env(safe-area-inset-bottom,0px))}
+.hoja h2{margin:0 0 12px;font-size:19px}
+.imp{display:flex;align-items:center;justify-content:center;gap:6px;margin:6px 0 14px}
+.imp input{width:60%;font-size:42px;font-weight:700;text-align:center;border:0;background:none;color:var(--text);outline:0}
+.imp span{font-size:32px;color:var(--muted)}
+.hoja input.t{width:100%;font-size:16px;padding:13px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);margin-bottom:12px}
+#chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:20px;padding:9px 14px;font-size:15px}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.hoja button.b{width:100%;font-size:17px;padding:14px;border-radius:14px;border:0;margin-top:8px;font-weight:600}
+.primario{background:var(--accent);color:#fff}
+.peligro{background:none;color:var(--danger)}
+.texto{background:none;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="top">
+  <select id="mes" aria-label="Mes"></select>
+  <small>Gastado este mes</small>
+  <b id="tot">0,00 €</b>
+</div>
+<div id="grafico" class="card"></div>
+<div class="buscar"><span>🔍</span><input id="q" type="search" placeholder="Buscar en todos los gastos" autocomplete="off"></div>
+<div class="aviso" id="aviso"></div>
+<ul id="lista"></ul>
+<p class="empty" id="vacio"></p>
+<button id="fab" aria-label="Añadir gasto">+</button>
+<div class="velo" id="velo"><div class="hoja">
+  <h2 id="ht">Nuevo gasto</h2>
+  <div class="imp"><input id="imp" type="text" inputmode="decimal" placeholder="0,00" autocomplete="off"><span>€</span></div>
+  <input class="t" id="con" type="text" placeholder="¿En qué? (opcional)" autocomplete="off">
+  <div id="chips"></div>
+  <input class="t" id="fec" type="date">
+  <button class="b primario" id="ok">Guardar</button>
+  <button class="b peligro" id="del">Borrar gasto</button>
+  <button class="b texto" id="no">Cancelar</button>
+</div></div>
+<script>
+var KEY="gastos-basicos", datos=[], sel=null, q="", filtroCat=null, edit=null, catSel="Comida", borrando=false;
+var CATS=["Comida","Transporte","Casa","Ocio","Compras","Otros"];
+var ICO={"Comida":"🍽️","Transporte":"🚌","Casa":"🏠","Ocio":"🎉","Compras":"🛍️","Otros":"✨"};
+var COL={"Comida":"#2f7d5b","Transporte":"#3b82c4","Casa":"#e0a526","Ocio":"#c25b9a","Compras":"#e0714a","Otros":"#8a8f98"};
+try{var s=localStorage.getItem(KEY); if(s) datos=JSON.parse(s)||[];}catch(e){}
+function guardar(){try{localStorage.setItem(KEY,JSON.stringify(datos));}catch(e){}}
+function $(i){return document.getElementById(i);}
+function eur(n){return n.toLocaleString("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";}
+function clave(d){return d.getFullYear()+"-"+(d.getMonth()+1);}
+function nombre(k){var p=k.split("-");return new Date(+p[0],+p[1]-1,1).toLocaleDateString("es-ES",{month:"long",year:"numeric"});}
+function ymd(d){var m=d.getMonth()+1,x=d.getDate();return d.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(x<10?"0":"")+x;}
+function grafico(lista,tot){
+  var g=$("grafico");
+  if(!lista.length||!(tot>0)){g.style.display="none";return;}
+  var por={};lista.forEach(function(x){por[x.k]=(por[x.k]||0)+x.n;});
+  var cats=Object.keys(por).sort(function(a,b){return por[b]-por[a];});
+  var C=2*Math.PI*40, off=0, arcs="", leg="";
+  cats.forEach(function(k){
+    var len=por[k]/tot*C, col=COL[k]||"#8a8f98";
+    var cl="lg"+(filtroCat===k?" on":"")+(filtroCat&&filtroCat!==k?" dim":"");
+    arcs+='<circle cx="60" cy="60" r="40" fill="none" stroke="'+col+'" stroke-width="18" stroke-dasharray="'+len+' '+(C-len)+'" stroke-dashoffset="'+(-off)+'" transform="rotate(-90 60 60)"/>';
+    off+=len;
+    leg+='<div class="'+cl+'" data-k="'+k+'"><i style="background:'+col+'"></i><span>'+(ICO[k]||"")+" "+k+'</span><b>'+eur(por[k])+'</b><em>'+Math.round(por[k]/tot*100)+'%</em></div>';
+  });
+  g.innerHTML='<svg viewBox="0 0 120 120" width="160" height="160"><circle cx="60" cy="60" r="40" fill="none" stroke="var(--line)" stroke-width="18"/>'+arcs+'</svg><div class="leyenda">'+leg+'</div>';
+  g.style.display="flex";
+}
+function pinta(){
+  var hoy=clave(new Date()), tots={}, ul=$("lista");
+  tots[hoy]=0;
+  datos.forEach(function(g){var k=clave(new Date(g.t));tots[k]=(tots[k]||0)+g.n;});
+  var keys=Object.keys(tots).sort(function(a,b){var x=a.split("-"),y=b.split("-");return (+y[0]*12+(+y[1]))-(+x[0]*12+(+x[1]));});
+  if(!sel||!(sel in tots)) sel=hoy;
+  var m=$("mes"); m.innerHTML="";
+  keys.forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=nombre(k);if(k===sel)o.selected=true;m.appendChild(o);});
+  $("tot").textContent=eur(tots[sel]);
+  var delMes=datos.filter(function(g){return clave(new Date(g.t))===sel;});
+  var txt=q.trim().toLowerCase();
+  grafico(txt?[]:delMes,tots[sel]);
+  var base=txt?datos:delMes;
+  var lista=base.filter(function(g){
+    if(filtroCat&&g.k!==filtroCat) return false;
+    if(!txt) return true;
+    return ((g.c||"")+" "+g.k+" "+g.n).toLowerCase().indexOf(txt)>-1;
+  });
+  lista.sort(function(a,b){return b.t-a.t});
+  ul.innerHTML="";
+  var suma=0;
+  lista.forEach(function(g){
+    suma+=g.n;
+    var d=new Date(g.t);
+    var li=document.createElement("li");
+    li.innerHTML='<div class="ic"></div><div class="info"><div class="name"></div><div class="meta"></div></div><span class="amt"></span>';
+    var ic=li.querySelector(".ic");ic.textContent=ICO[g.k]||"✨";ic.style.background=(COL[g.k]||"#8a8f98")+"26";
+    li.querySelector(".name").textContent=g.c||g.k;
+    li.querySelector(".meta").textContent=g.k+" · "+d.toLocaleDateString("es-ES",txt?{day:"numeric",month:"short",year:"numeric"}:{day:"numeric",month:"short"});
+    li.querySelector(".amt").textContent=eur(g.n);
+    li.onclick=function(){abrir(g);};
+    ul.appendChild(li);
+  });
+  var av=$("aviso");
+  if(txt||filtroCat){
+    av.style.display="block";
+    av.textContent=lista.length+(lista.length===1?" gasto":" gastos")+" · "+eur(suma)+(txt?" · en todos los meses":"");
+    if(filtroCat){var bt=document.createElement("button");bt.textContent=(ICO[filtroCat]||"")+" "+filtroCat+" ✕";bt.onclick=function(){filtroCat=null;pinta();};av.appendChild(bt);}
+  }else av.style.display="none";
+  $("vacio").textContent=lista.length?"":(txt?"No he encontrado nada con esa búsqueda.":(filtroCat?"No hay gastos de esta categoría.":"Aún no hay gastos este mes. Pulsa el + para apuntar el primero."));
+}
+function chips(){$("chips").innerHTML=CATS.map(function(k){return '<button type="button" class="chip'+(k===catSel?" on":"")+'" data-k="'+k+'">'+ICO[k]+" "+k+"</button>";}).join("");}
+function abrir(g){
+  edit=g||null;borrando=false;
+  $("ht").textContent=g?"Editar gasto":"Nuevo gasto";
+  $("imp").value=g?String(g.n).replace(".",","):"";
+  $("con").value=g?(g.c||""):"";
+  catSel=g?g.k:"Comida";
+  $("fec").value=ymd(g?new Date(g.t):new Date());
+  $("del").style.display=g?"block":"none";$("del").textContent="Borrar gasto";
+  chips();$("velo").className="velo on";
+  if(!g) setTimeout(function(){$("imp").focus();},60);
+}
+function cerrar(){$("velo").className="velo";}
+$("fab").onclick=function(){abrir();};
+$("no").onclick=cerrar;
+$("velo").onclick=function(e){if(e.target===this)cerrar();};
+$("chips").onclick=function(e){var b=e.target.closest(".chip");if(b){catSel=b.getAttribute("data-k");chips();}};
+$("grafico").onclick=function(e){var r=e.target.closest(".lg");if(r){var k=r.getAttribute("data-k");filtroCat=(filtroCat===k)?null:k;pinta();}};
+$("mes").onchange=function(){sel=this.value;filtroCat=null;pinta();};
+$("q").oninput=function(){q=this.value;pinta();};
+$("ok").onclick=function(){
+  var n=parseFloat($("imp").value.replace(",","."));
+  if(!(n>0)){$("imp").focus();return;}
+  var f=$("fec").value||ymd(new Date()), p=f.split("-"), t;
+  if(edit&&ymd(new Date(edit.t))===f) t=edit.t;
+  else if(f===ymd(new Date())) t=Date.now();
+  else t=new Date(+p[0],+p[1]-1,+p[2],12,0,0).getTime();
+  var c=$("con").value.trim();
+  if(edit){edit.n=n;edit.c=c;edit.k=catSel;edit.t=t;}
+  else datos.push({t:t,n:n,c:c,k:catSel});
+  guardar();sel=clave(new Date(t));filtroCat=null;cerrar();pinta();
+};
+$("del").onclick=function(){
+  if(!borrando){borrando=true;this.textContent="Toca otra vez para confirmar";return;}
+  datos=datos.filter(function(x){return x!==edit;});guardar();cerrar();pinta();
+};
+pinta();
+if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}
+</script>
+</body>
+</html>
